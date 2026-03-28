@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>L'Essence Perfumes - Collection</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@400;500;600&family=Open+Sans:wght@400;500&family=Dancing+Script:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/menu.css">
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="header-container">
+        <a href="index.html" class="logo">L'Essence Perfumes</a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li>
+              <button class="theme-toggle" onclick="toggleTheme()">
+                <i class="fas fa-sun"></i>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="menu-hero">
+      <div class="hero-content">
+        <h1>The Collection – Scents, Crafted With Soul</h1>
+        <p>Curated fragrances for every mood, moment, and personality</p>
+      </div>
+      <div class="scroll-indicator">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </section>
+
+    <!-- Category Navigation -->
+    <nav class="category-nav" id="categoryNav">
+      <div class="category-container">
+        <div class="category-pills">
+          <a href="#signature" class="category-pill" data-section="signature">
+            <i class="fas fa-crown"></i> Signature Scents
+          </a>
+          <a href="#floral" class="category-pill" data-section="floral">
+            <i class="fas fa-leaf"></i> Floral Collection
+          </a>
+          <a href="#woody" class="category-pill" data-section="woody">
+            <i class="fas fa-tree"></i> Woody Notes
+          </a>
+          <a href="#fresh" class="category-pill" data-section="fresh">
+            <i class="fas fa-wind"></i> Fresh & Citrus
+          </a>
+          <a href="#combos" class="category-pill" data-section="combos">
+            <i class="fas fa-gift"></i> Sets & Combos
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Discovery Set Banner -->
+    <section id="discover-banner">
+      <div class="discover-container">
+        <h2>Discovery Set 🎁</h2>
+        <p>
+          Experience 5 best-selling fragrances in travel-friendly sizes. Find your signature scent without commitment.
+        </p>
+        <a href="#combos" class="discover-btn">Explore Set</a>
+      </div>
+    </section>
+
+    <!-- Signature Scents Section -->
+    <section class="menu-section signature" id="signature">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 class="section-title">Signature Scents</h2>
+          <p class="section-subtitle">
+            Iconic fragrances that define L'Essence Perfumes
+          </p>
+        </div>
+        <div class="menu-grid">
+          <!-- Signature Scents Cards -->
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/ombre-noir.jpg"
+              alt="Ombre Noir"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Ombre Noir</h3>
+              <div class="card-meta">
+                <span class="card-price">₹4,999</span>
+                <span class="card-calories">• 100ml EDP</span>
+              </div>
+              <p class="card-description">
+                Mysterious blend of oud, sandalwood, and black currant. Creates an aura of sophistication.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Oud</span>
+                <span class="ingredient-tag">Sandalwood</span>
+                <span class="ingredient-tag">Black Currant</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+            <span class="card-tag">BESTSELLER</span>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/rose-elysium.jpg"
+              alt="Rose Élysium"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Rose Élysium</h3>
+              <div class="card-meta">
+                <span class="card-price">₹3,799</span>
+                <span class="card-calories">• 100ml EDP</span>
+              </div>
+              <p class="card-description">
+                Delicate Bulgarian rose with white musk and peony. Captures the essence of eternal spring.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Bulgarian Rose</span>
+                <span class="ingredient-tag">White Musk</span>
+                <span class="ingredient-tag">Peony</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/citrus-aureus.jpg"
+              alt="Citrus Aureus"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Citrus Aureus</h3>
+              <div class="card-meta">
+                <span class="card-price">₹3,299</span>
+                <span class="card-calories">• 100ml EDT</span>
+              </div>
+              <p class="card-description">
+                Zesty bergamot and Sicilian lemon with subtle vetiver notes. Perfect for daytime elegance.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Bergamot</span>
+                <span class="ingredient-tag">Sicilian Lemon</span>
+                <span class="ingredient-tag">Vetiver</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+            <span class="card-tag">NEW</span>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/vanilla-ambre.jpg"
+              alt="Vanilla Ambré"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Vanilla Ambré</h3>
+              <div class="card-meta">
+                <span class="card-price">₹4,299</span>
+                <span class="card-calories">• 100ml EDP</span>
+              </div>
+              <p class="card-description">
+                Rich Madagascar vanilla intertwined with amber and tonka bean for a warm, sensual experience.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Madagascar Vanilla</span>
+                <span class="ingredient-tag">Amber</span>
+                <span class="ingredient-tag">Tonka Bean</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/jasmine-nocturne.jpg"
+              alt="Jasmine Nocturne"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Jasmine Nocturne</h3>
+              <div class="card-meta">
+                <span class="card-price">₹3,899</span>
+                <span class="card-calories">• 100ml EDP</span>
+              </div>
+              <p class="card-description">
+                Night-blooming jasmine with hints of tuberose and creamy sandalwood base.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Jasmine</span>
+                <span class="ingredient-tag">Tuberose</span>
+                <span class="ingredient-tag">Sandalwood</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+            <span class="card-tag">LUXURY</span>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/santal-blanc.jpg"
+              alt="Santal Blanc"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Santal Blanc</h3>
+              <div class="card-meta">
+                <span class="card-price">₹4,599</span>
+                <span class="card-calories">• 100ml EDP</span>
+              </div>
+              <p class="card-description">
+                Pure Australian sandalwood with creamy coconut and milky accord.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Australian Sandalwood</span>
+                <span class="ingredient-tag">Coconut</span>
+                <span class="ingredient-tag">Milky Accord</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+            <span class="card-tag">PREMIUM</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Floral Collection Section -->
+    <section class="menu-section floral" id="floral">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 class="section-title">Floral Collection</h2>
+          <p class="section-subtitle">Romantic and delicate bouquet scents</p>
+        </div>
+        <div class="menu-grid">
+          <!-- Floral Cards -->
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/peony-blush.jpg"
+              alt="Peony Blush"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Peony Blush</h3>
+              <div class="card-meta">
+                <span class="card-price">₹3,499</span>
+                <span class="card-calories">• 100ml EDT</span>
+              </div>
+              <p class="card-description">
+                Fresh peony petals with raspberry and magnolia. Youthful and vibrant.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Peony</span>
+                <span class="ingredient-tag">Raspberry</span>
+                <span class="ingredient-tag">Magnolia</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/orchidee-royale.jpg"
+              alt="Orchidée Royale"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Orchidée Royale</h3>
+              <div class="card-meta">
+                <span class="card-price">₹4,199</span>
+                <span class="card-calories">• 100ml EDP</span>
+              </div>
+              <p class="card-description">
+                Exotic orchid with vanilla and white woods. Regal and sophisticated.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Orchid</span>
+                <span class="ingredient-tag">Vanilla</span>
+                <span class="ingredient-tag">White Woods</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+            <span class="card-tag">LUXURY</span>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/lavender-fields.jpg"
+              alt="Lavender Fields"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Lavender Fields</h3>
+              <div class="card-meta">
+                <span class="card-price">₹2,999</span>
+                <span class="card-calories">• 100ml EDT</span>
+              </div>
+              <p class="card-description">
+                Provence lavender with herbal notes and clean musk. Calming and serene.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Lavender</span>
+                <span class="ingredient-tag">Herbal Notes</span>
+                <span class="ingredient-tag">Clean Musk</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/tuberose-velvet.jpg"
+              alt="Tuberose Velvet"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Tuberose Velvet</h3>
+              <div class="card-meta">
+                <span class="card-price">₹3,899</span>
+                <span class="card-calories">• 100ml EDP</span>
+              </div>
+              <p class="card-description">
+                Creamy tuberose with coconut and white floral bouquet.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Tuberose</span>
+                <span class="ingredient-tag">Coconut</span>
+                <span class="ingredient-tag">White Florals</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/gardenia-moon.jpg"
+              alt="Gardenia Moon"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Gardenia Moon</h3>
+              <div class="card-meta">
+                <span class="card-price">₹3,699</span>
+                <span class="card-calories">• 100ml EDP</span>
+              </div>
+              <p class="card-description">
+                Night-blooming gardenia with jasmine and orange blossom.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Gardenia</span>
+                <span class="ingredient-tag">Jasmine</span>
+                <span class="ingredient-tag">Orange Blossom</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/hydrangea-breeze.jpg"
+              alt="Hydrangea Breeze"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Hydrangea Breeze</h3>
+              <div class="card-meta">
+                <span class="card-price">₹3,199</span>
+                <span class="card-calories">• 100ml EDT</span>
+              </div>
+              <p class="card-description">
+                Fresh hydrangea with green tea and dewy notes.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Hydrangea</span>
+                <span class="ingredient-tag">Green Tea</span>
+                <span class="ingredient-tag">Dewy Notes</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Woody Notes Section -->
+    <section class="menu-section woody" id="woody">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 class="section-title">Woody Notes</h2>
+          <p class="section-subtitle">Earthy, warm, and sophisticated scents</p>
+        </div>
+        <div class="menu-grid">
+          <!-- Woody Cards -->
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/cedar-sanctuary.jpg"
+              alt="Cedar Sanctuary"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Cedar Sanctuary</h3>
+              <div class="card-meta">
+                <span class="card-price">₹3,899</span>
+                <span class="card-calories">• 100ml EDP</span>
+              </div>
+              <p class="card-description">
+                Atlas cedar with vetiver and patchouli. Grounding and masculine.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Atlas Cedar</span>
+                <span class="ingredient-tag">Vetiver</span>
+                <span class="ingredient-tag">Patchouli</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/patchouli-noir.jpg"
+              alt="Patchouli Noir"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Patchouli Noir</h3>
+              <div class="card-meta">
+                <span class="card-price">₹4,299</span>
+                <span class="card-calories">• 100ml EDP</span>
+              </div>
+              <p class="card-description">
+                Dark patchouli with leather and black pepper. Mysterious and intense.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Patchouli</span>
+                <span class="ingredient-tag">Leather</span>
+                <span class="ingredient-tag">Black Pepper</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+            <span class="card-tag">INTENSE</span>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/sandalwood-essence.jpg"
+              alt="Sandalwood Essence"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Sandalwood Essence</h3>
+              <div class="card-meta">
+                <span class="card-price">₹4,599</span>
+                <span class="card-calories">• 100ml EDP</span>
+              </div>
+              <p class="card-description">
+                Pure Mysore sandalwood with creamy milk and soft spices.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Mysore Sandalwood</span>
+                <span class="ingredient-tag">Creamy Milk</span>
+                <span class="ingredient-tag">Soft Spices</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/amber-wood.jpg"
+              alt="Amber Wood"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Amber Wood</h3>
+              <div class="card-meta">
+                <span class="card-price">₹3,999</span>
+                <span class="card-calories">• 100ml EDP</span>
+              </div>
+              <p class="card-description">
+                Warm amber with oud and smoky woods. Luxurious and sensual.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Amber</span>
+                <span class="ingredient-tag">Oud</span>
+                <span class="ingredient-tag">Smoky Woods</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/teak-temple.jpg"
+              alt="Teak Temple"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Teak Temple</h3>
+              <div class="card-meta">
+                <span class="card-price">₹3,799</span>
+                <span class="card-calories">• 100ml EDP</span>
+              </div>
+              <p class="card-description">
+                Burmese teak with incense and golden resins.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Burmese Teak</span>
+                <span class="ingredient-tag">Incense</span>
+                <span class="ingredient-tag">Golden Resins</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/pine-forest.jpg"
+              alt="Pine Forest"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Pine Forest</h3>
+              <div class="card-meta">
+                <span class="card-price">₹3,499</span>
+                <span class="card-calories">• 100ml EDT</span>
+              </div>
+              <p class="card-description">
+                Fresh pine needles with eucalyptus and crisp air accord.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Pine</span>
+                <span class="ingredient-tag">Eucalyptus</span>
+                <span class="ingredient-tag">Crisp Air</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fresh & Citrus Section -->
+    <section class="menu-section fresh" id="fresh">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 class="section-title">Fresh & Citrus</h2>
+          <p class="section-subtitle">Uplifting and energizing scents</p>
+        </div>
+        <div class="menu-grid">
+          <!-- Fresh Cards -->
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/bergamot-dawn.jpg"
+              alt="Bergamot Dawn"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Bergamot Dawn</h3>
+              <div class="card-meta">
+                <span class="card-price">₹3,199</span>
+                <span class="card-calories">• 100ml EDT</span>
+              </div>
+              <p class="card-description">
+                Sparkling bergamot with ginger and white tea. Perfect morning scent.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Bergamot</span>
+                <span class="ingredient-tag">Ginger</span>
+                <span class="ingredient-tag">White Tea</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/sea-breeze.jpg"
+              alt="Sea Breeze"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Sea Breeze</h3>
+              <div class="card-meta">
+                <span class="card-price">₹3,499</span>
+                <span class="card-calories">• 100ml EDT</span>
+              </div>
+              <p class="card-description">
+                Oceanic notes with sea salt, driftwood, and marine accord.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Sea Salt</span>
+                <span class="ingredient-tag">Driftwood</span>
+                <span class="ingredient-tag">Marine Accord</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+            <span class="card-tag">REFRESHING</span>
+          </div>
+          <div class="menu-card enhanced">
+            <img
+              src="./assests/grapefruit-zest.jpg"
+              alt="Grapefruit Zest"
+              class="card-image"
+              loading="lazy"
+            />
+            <div class="card-content">
+              <h3 class="card-title">Grapefruit Zest</h3>
+              <div class="card-meta">
+                <span class="card-price">₹2,999</span>
+                <span class="card-calories">• 100ml EDT</span>
+              </div>
+              <p class="card-description">
+                Juicy pink grapefruit with mint and verbena. Energizing and cheerful.
+              </p>
+              <div class="ingredients-tags">
+                <span class="ingredient-tag">Pink Grapefruit</span>
+                <span class="ingredient-tag">Mint</span>
+                <span class="ingredient-tag">Verbena</span>
+              </div>
+              <div class="card-actions">
+                <button class="heart-btn" onclick="toggleHeart(this)">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button class="card-button">🛒 Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Combo Sets Section -->
+    <section class="menu-section combos" id="combos">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 class="section-title">Gift Sets & Combos</h2>
+          <p class="section-subtitle">Perfect pairings for gifting or self-indulgence</p>
+        </div>
+        <div class="combo-card">
+          <div class="combo-images">
+            <img
+              src="./assests/set-discovery.jpg"
+              alt="Discovery Set"
+              class="combo-image"
+              loading="lazy"
+            />
+            <img
+              src="./assests/set-bottles.jpg"
+              alt="Travel Bottles"
+              class="combo-image"
+              loading="lazy"
+            />
+            <img
+              src="./assests/set-packaging.jpg"
+              alt="Luxury Packaging"
+              class="combo-image"
+              loading="lazy"
+            />
+            <img
+              src="./assests/set-giftbox.jpg"
+              alt="Gift Box"
+              class="combo-image"
+              loading="lazy"
+            />
+          </div>
+          <div class="combo-content">
+            <h3 class="combo-title">Discovery Set</h3>
+            <p class="combo-description">
+              Experience 5 best-selling fragrances in 10ml travel sizes. Includes Ombre Noir, Rose Élysium, Citrus Aureus, Vanilla Ambré, and Jasmine Nocturne.
+            </p>
+            <div class="combo-price">
+              ₹4,999
+              <span
+                style="
+                  text-decoration: line-through;
+                  color: #999;
+                  font-size: 1rem;
+                "
+                >₹6,200</span
+              >
+            </div>
+            <button class="card-button">Add to Cart</button>
+          </div>
+        </div>
+        <div class="combo-card">
+          <div class="combo-images">
+            <img
+              src="./assests/set-daynight.jpg"
+              alt="Day & Night Set"
+              class="combo-image"
+              loading="lazy"
+            />
+            <img
+              src="./assests/set-perfumes.jpg"
+              alt="Full Bottles"
+              class="combo-image"
+              loading="lazy"
+            />
+            <img
+              src="./assests/set-giftwrap.jpg"
+              alt="Gift Wrapped"
+              class="combo-image"
+              loading="lazy"
+            />
+            <img
+              src="./assests/set-card.jpg"
+              alt="Gift Card"
+              class="combo-image"
+              loading="lazy"
+            />
+          </div>
+          <div class="combo-content">
+            <h3 class="combo-title">Day & Night Collection</h3>
+            <p class="combo-description">
+              Perfect duo for every occasion. Citrus Aureus (100ml EDT) for daytime freshness and Ombre Noir (100ml EDP) for evening sophistication.
+            </p>
+            <div class="combo-price">
+              ₹7,499
+              <span
+                style="
+                  text-decoration: line-through;
+                  color: #999;
+                  font-size: 1rem;
+                "
+                >₹8,298</span
+              >
+            </div>
+            <button class="card-button">Add to Cart</button>
+          </div>
+        </div>
+        <div class="combo-card">
+          <div class="combo-images">
+            <img
+              src="./assests/set-luxury.jpg"
+              alt="Luxury Set"
+              class="combo-image"
+              loading="lazy"
+            />
+            <img
+              src="./assests/set-presentation.jpg"
+              alt="Premium Presentation"
+              class="combo-image"
+              loading="lazy"
+            />
+            <img
+              src="./assests/set-accessories.jpg"
+              alt="Accessories"
+              class="combo-image"
+              loading="lazy"
+            />
+            <img
+              src="./assests/set-box.jpg"
+              alt="Wooden Box"
+              class="combo-image"
+              loading="lazy"
+            />
+          </div>
+          <div class="combo-content">
+            <h3 class="combo-title">Ultimate Luxury Set</h3>
+            <p class="combo-description">
+              Our premium offering: Ombre Noir, Rose Élysium, and Santal Blanc (100ml EDP each) in a handcrafted wooden box with complimentary atomizer.
+            </p>
+            <div class="combo-price">
+              ₹12,999
+              <span
+                style="
+                  text-decoration: line-through;
+                  color: #999;
+                  font-size: 1rem;
+                "
+                >₹14,697</span
+              >
+            </div>
+            <button class="card-button">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews-section">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 class="section-title">What Our Clients Say</h2>
+          <p class="section-subtitle">Experiences from fragrance connoisseurs</p>
+        </div>
+        <div class="review-cards">
+          <div class="review-card">
+            <img
+              src="https://picsum.photos/seed/reviewer1/80"
+              alt="Customer"
+              class="reviewer-photo"
+            />
+            <div class="review-content">
+              <h4 class="reviewer-name">Ananya S.</h4>
+              <div class="review-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="review-text">
+                "Ombre Noir is absolutely mesmerizing! The scent lasts all day and I receive compliments everywhere I go."
+              </p>
+              <span class="review-date">May 2025</span>
+            </div>
+          </div>
+          <div class="review-card">
+            <img
+              src="https://picsum.photos/seed/reviewer2/80"
+              alt="Customer"
+              class="reviewer-photo"
+            />
+            <div class="review-content">
+              <h4 class="reviewer-name">Vikram M.</h4>
+              <div class="review-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+              </div>
+              <p class="review-text">
+                "The Discovery Set helped me find my perfect signature scent. Exceptional quality and service!"
+              </p>
+              <span class="review-date">June 2025</span>
+            </div>
+          </div>
+          <div class="review-card">
+            <img
+              src="https://picsum.photos/seed/reviewer3/80"
+              alt="Customer"
+              class="reviewer-photo"
+            />
+            <div class="review-content">
+              <h4 class="reviewer-name">Priya K.</h4>
+              <div class="review-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+              </div>
+              <p class="review-text">
+                "Rose Élysium captured my heart! It's the perfect balance of floral and sophistication."
+              </p>
+              <span class="review-date">June 2025</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-cta">
+          <a
+            href="#"
+            class="review-btn"
+            target="_blank"
+          >
+            <i class="fas fa-edit"></i> Share Your Experience
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection Note Section -->
+    <section class="menu-note">
+      <p>
+        <i
+          class="fas fa-leaf"
+          style="color: var(--primary); margin-right: 0.5rem"
+        ></i>
+        All our fragrances are crafted with natural essences and sustainable ingredients. Free shipping on orders above ₹5,000.
+        <i
+          class="fas fa-heart"
+          style="color: var(--primary); margin-left: 0.5rem"
+        ></i>
+      </p>
+    </section>
+
+    <footer>
+      <div class="footer-content">
+        <nav class="footer-nav">
+          <a href="index.html">Home</a>
+          <a href="collection.html">Collection</a>
+          <a href="contact.html">Contact</a>
+          <a href="#about">Our Story</a>
+          <a href="#scent-consultation">Scent Consultation</a>
+        </nav>
+        <div class="footer-bottom">
+          <p>&copy; 2025 L'Essence Perfumes. Crafted with passion and artistry.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/menu.js"></script>
+  </body>
+</html>

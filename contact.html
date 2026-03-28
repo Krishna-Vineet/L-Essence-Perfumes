@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - L'Essence Perfumes</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/reachus.css">
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="header-container">
+        <a href="index.html" class="logo">L'Essence Perfumes</a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li>
+              <button class="theme-toggle" onclick="toggleTheme()">
+                <i class="fas fa-sun"></i>
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="reach-hero">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <h1>Connect With Our Fragrance House</h1>
+          <p>
+            We'd love to hear from you – scent consultations, bespoke orders, feedback or simply to share your fragrance journey.
+          </p>
+        </div>
+      </section>
+
+      <!-- Contact Details -->
+      <section id="contact-details">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fa-solid fa-store"></i>
+            </div>
+            <h3>Visit Our Boutique</h3>
+            <p>5th Avenue<br />Connaught Place<br />Delhi 110001</p>
+            <p class="contact-note">By appointment only</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <h3>Call Us</h3>
+            <p>+91 98765 43210<br />Scent Consultation<br />Personalized Service</p>
+            <p class="contact-note">Mon-Sat: 10AM - 7PM</p>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <h3>Email Us</h3>
+            <p>
+              contact@lessenceperfumes.com<br />Bespoke Orders<br />Wholesale Inquiries
+            </p>
+            <p class="contact-note">Response within 24 hours</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Form -->
+      <section id="contact-form">
+        <div class="form-container">
+          <h2>Personal Scent Consultation</h2>
+          <p>
+            Let us guide you to your perfect fragrance. Share your preferences and our perfumers will create a personalized recommendation.
+          </p>
+
+          <form class="contact-form" id="contactForm">
+            <div class="form-grid">
+              <div class="form-row">
+                <div class="form-group">
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Your Email"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="phone"
+                  name="phone"
+                  placeholder="Phone Number"
+                />
+              </div>
+              <div class="select-row">
+                <div class="form-group">
+                  <select id="interest" name="interest" required>
+                    <option value="" disabled selected>What brings you to us?</option>
+                    <option value="consultation">Personal Scent Consultation</option>
+                    <option value="bespoke">Bespoke Fragrance Creation</option>
+                    <option value="corporate">Corporate Gifting</option>
+                    <option value="wholesale">Wholesale Inquiry</option>
+                    <option value="general">General Inquiry</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <select id="scent-preference" name="scent-preference">
+                    <option value="" disabled selected>Scent Preference (Optional)</option>
+                    <option value="floral">Floral & Romantic</option>
+                    <option value="woody">Woody & Earthy</option>
+                    <option value="fresh">Fresh & Citrus</option>
+                    <option value="oriental">Oriental & Spicy</option>
+                    <option value="gourmand">Gourmand & Sweet</option>
+                    <option value="unsure">Unsure - Need Guidance</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Tell us about your fragrance journey, preferences, or any specific requirements..."
+                  required
+                ></textarea>
+              </div>
+            </div>
+            <button type="submit" class="submit-btn">Request Consultation ✨</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Map Location -->
+      <section id="map-location">
+        <h2
+          style="
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 4vw, 3rem);
+            color: var(--accent);
+            margin-bottom: 1rem;
+          "
+        >
+          Visit Our Flagship Boutique
+        </h2>
+        <p style="font-size: 1.1rem; opacity: 0.8; margin-bottom: 2rem">
+          Located in the heart of Delhi's luxury shopping district, our boutique offers an immersive fragrance experience.
+        </p>
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.427174171285!2d77.21713527569047!3d28.629235391187675!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd37b741d057%3A0xcdee88e47393c3f1!2sConnaught%20Place%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1750147167603!5m2!1sen!2sin"
+            width="100%"
+            height="400"
+            style="border: 0; border-radius: 20px"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <div class="map-dark-overlay"></div>
+          <a
+            href="https://www.google.com/maps/place/Connaught+Place,+New+Delhi,+Delhi/@28.6292354,77.2171353,17z/data=!3m1!4b1!4m6!3m5!1s0x390cfd37b741d057:0xcdee88e47393c3f1!8m2!3d28.6292307!4d77.2197102!16zL20vMDR0MXBt?entry=ttu&g_ep=EgoyMDI1MDYxMS4wIKXMDSoASAFQAw%3D%3D"
+            target="_blank"
+          >
+            <div class="map-overlay">
+              <i class="fa-solid fa-store"></i> &nbsp; L'Essence Perfumes Boutique
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Bespoke Services Section -->
+      <section id="bespoke">
+        <div class="bespoke-wrapper">
+          <h2>Bespoke Fragrance Creation</h2>
+          <p class="section-subheading">
+            Experience the art of custom perfumery. Create a scent that's uniquely yours, crafted by our master perfumers.
+          </p>
+
+          <div class="service-cards">
+            <div class="service-card">
+              <h3><i class="fas fa-user-check"></i> &nbsp; Personal Consultation</h3>
+              <p>
+                One-on-one session with our perfumer to understand your personality, preferences, and create your signature scent.
+              </p>
+              <span class="service-price">Starting from ₹15,000</span>
+            </div>
+            <div class="service-card">
+              <h3><i class="fas fa-ring"></i> &nbsp; Wedding & Special Occasions</h3>
+              <p>
+                Create a custom fragrance for your wedding, anniversary, or milestone celebration. Includes keepsake bottle.
+              </p>
+              <span class="service-price">Starting from ₹25,000</span>
+            </div>
+            <div class="service-card">
+              <h3>
+                <i class="fas fa-building"></i> &nbsp; Corporate Gifting
+              </h3>
+              <p>
+                Exclusive fragrances for corporate clients, brand collaborations, and luxury gifts with custom packaging.
+              </p>
+              <span class="service-price">Custom Quote</span>
+            </div>
+          </div>
+
+          <a
+            href="#contact-form"
+            class="bespoke-btn"
+            >Inquire About Bespoke Service ✨</a
+          >
+        </div>
+      </section>
+
+      <!-- Newsletter Section -->
+      <section id="newsletter">
+        <div class="newsletter-wrapper">
+          <h3>Join Our Fragrance Family</h3>
+          <p>
+            Subscribe to receive exclusive previews of new collections, perfume care tips, and invitations to private events.
+          </p>
+
+          <form class="newsletter-form" id="newsletterForm">
+            <div class="newsletter-input-group">
+              <input
+                type="email"
+                id="newsletter-email"
+                name="newsletter-email"
+                placeholder="Enter your email"
+                required
+              />
+              <button type="submit" class="newsletter-btn">Subscribe</button>
+            </div>
+            <div class="newsletter-checkbox">
+              <input type="checkbox" id="privacy-consent" required />
+              <label for="privacy-consent">
+                I agree to receive updates and promotions from L'Essence Perfumes. I can unsubscribe at any time.
+              </label>
+            </div>
+          </form>
+          
+          <div class="social-icons">
+            <a
+              href="https://instagram.com/lessenceperfumes"
+              target="_blank"
+              aria-label="Follow us on Instagram"
+            >
+              <i class="fab fa-instagram"></i> Instagram
+            </a>
+            <a
+              href="https://pinterest.com/lessenceperfumes"
+              target="_blank"
+              aria-label="Follow us on Pinterest"
+            >
+              <i class="fab fa-pinterest-p"></i> Pinterest
+            </a>
+            <a
+              href="https://youtube.com/lessenceperfumes"
+              target="_blank"
+              aria-label="Watch our videos on YouTube"
+            >
+              <i class="fab fa-youtube"></i> YouTube
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <nav class="footer-nav">
+          <a href="index.html">Home</a>
+          <a href="collection.html">Collection</a>
+          <a href="contact.html">Contact</a>
+          <a href="#about">Our Story</a>
+          <a href="#bespoke">Bespoke Services</a>
+        </nav>
+        <div class="footer-bottom">
+          <p>&copy; 2025 L'Essence Perfumes. Crafted with passion and artistry.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Success Message -->
+    <div class="success-message" id="successMessage">
+      <h3>✨ Thank You for Your Interest!</h3>
+      <p>Our fragrance consultant will contact you within 24 hours to schedule your personal scent consultation.</p>
+    </div>
+
+    <script src="./js/reachus.js"></script>
+  </body>
+</html>

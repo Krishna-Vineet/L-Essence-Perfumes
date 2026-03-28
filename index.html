@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>L'Essence Perfumes - Timeless Fragrances. Modern Luxury.</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/index.css" />
+  </head>
+  <body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+      <div class="doodle-container">
+        <div class="perfume-bottle">
+          <div class="bottle">
+            <div class="bottle-neck"></div>
+            <div class="bottle-body">
+              <div class="liquid"></div>
+            </div>
+            <div class="bottle-base"></div>
+          </div>
+          <div class="scent-waves">
+            <span class="wave wave-1"></span>
+            <span class="wave wave-2"></span>
+            <span class="wave wave-3"></span>
+          </div>
+        </div>
+        <div class="floating-doodles">
+          <div class="doodle doodle-1">🌸</div>
+          <div class="doodle doodle-2">✨</div>
+          <div class="doodle doodle-3">🌿</div>
+        </div>
+      </div>
+      <div class="loader-text">Crafting Your Fragrance<span class="dot">.</span><span class="dot">.</span><span class="dot">.</span></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="index.html" class="logo">L'Essence Perfumes</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="collection.html">Collection</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li>
+            <a href="#"
+              >Shop Now &nbsp;<i class="fas fa-external-link-alt"></i
+            ></a>
+          </li>
+        </ul>
+        <button class="theme-toggle" id="themeToggle">
+          <i class="fas fa-sun"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home" style="position: relative">
+      <video
+        autoplay
+        loop
+        muted
+        playsinline
+        class="hero-bg-video"
+        style="
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          z-index: 0;
+          pointer-events: none;
+          opacity: 0.45;
+        "
+      >
+        <source src="./assests/perfume-hero-bg.mp4" type="video/mp4" />
+        <!-- fallback image or background here if needed -->
+      </video>
+      <div class="hero-content">
+        <h1>L'Essence Perfumes</h1>
+        <h2>Timeless Fragrances. Modern Luxury.</h2>
+        <p>Crafting signature scents for every moment – Elegant, Evocative, Essential</p>
+        <div class="hero-buttons">
+          <a href="collection.html" class="btn btn-primary">
+            <i class="fas fa-gem"></i> View Collection
+          </a>
+          <a href="#shop" class="btn btn-outline">
+            <i class="fas fa-shopping-cart"></i> Shop Now
+          </a>
+          <a href="#discover" class="btn btn-outline">
+            <i class="fas fa-search"></i> Find Your Scent
+          </a>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <i class="fas fa-chevron-down"></i>
+        <p>Discover the scents</p>
+      </div>
+    </section>
+
+    <!-- Featured Fragrances -->
+    <section class="items-section" id="collection">
+      <div class="container">
+        <h2 class="section-title fade-in">Featured Fragrances</h2>
+        <div class="items-grid">
+          <div class="item-card slide-in-left">
+            <div
+              class="item-image"
+              style="
+                background-image: url('./assests/ombre-noir.jpg');
+                background-size: cover;
+                background-position: center;
+              "
+            >
+              <i class="fas fa-moon"></i>
+            </div>
+            <div class="item-tags">
+              <span class="tag">Mysterious</span>
+              <span class="tag">Best Seller</span>
+            </div>
+            <h3 class="item-name">Ombre Noir</h3>
+            <p class="item-description">
+              A captivating blend of oud, sandalwood, and black currant that creates an aura of mystery and sophistication.
+            </p>
+            <div class="item-price">₹4,999</div>
+          </div>
+
+          <div class="item-card slide-in-right">
+            <div
+              class="item-image"
+              style="
+                background-image: url('./assests/rose-elysium.jpg');
+                background-size: cover;
+                background-position: center;
+              "
+            >
+              <i class="fas fa-rose"></i>
+            </div>
+            <div class="item-tags">
+              <span class="tag">Floral</span>
+              <span class="tag">Premium</span>
+            </div>
+            <h3 class="item-name">Rose Élysium</h3>
+            <p class="item-description">
+              Delicate Bulgarian rose blended with white musk and peony, capturing the essence of eternal spring.
+            </p>
+            <div class="item-price">₹3,799</div>
+          </div>
+
+          <div class="item-card slide-in-left">
+            <div
+              class="item-image"
+              style="
+                background-image: url('./assests/citrus-aureus.jpg');
+                background-size: cover;
+                background-position: center;
+              "
+            >
+              <i class="fas fa-lemon"></i>
+            </div>
+            <div class="item-tags">
+              <span class="tag">Fresh</span>
+              <span class="tag">Day Wear</span>
+            </div>
+            <h3 class="item-name">Citrus Aureus</h3>
+            <p class="item-description">
+              Zesty bergamot and Sicilian lemon with subtle vetiver notes, perfect for daytime elegance.
+            </p>
+            <div class="item-price">₹3,299</div>
+          </div>
+
+          <div class="item-card slide-in-right">
+            <div
+              class="item-image"
+              style="
+                background-image: url('./assests/vanilla-ambre.jpg');
+                background-size: cover;
+                background-position: center;
+              "
+            >
+              <i class="fas fa-fire"></i>
+            </div>
+            <div class="item-tags">
+              <span class="tag">Warm</span>
+              <span class="tag">Evening</span>
+            </div>
+            <h3 class="item-name">Vanilla Ambré</h3>
+            <p class="item-description">
+              Rich Madagascar vanilla intertwined with amber and tonka bean for a warm, sensual experience.
+            </p>
+            <div class="item-price">₹4,299</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why L'Essence Section -->
+    <section class="why-section">
+      <div class="container">
+        <div class="why-content">
+          <div class="why-text slide-in-left">
+            <h2>Why L'Essence Perfumes?</h2>
+            <div class="why-features">
+              <div class="feature">
+                <div class="feature-icon">
+                  <i class="fas fa-leaf"></i>
+                </div>
+                <div class="feature-text">
+                  <h3>100% Natural Essences</h3>
+                  <p>
+                    We use only the finest natural ingredients sourced from sustainable suppliers worldwide
+                  </p>
+                </div>
+              </div>
+              <div class="feature">
+                <div class="feature-icon">
+                  <i class="fas fa-flask"></i>
+                </div>
+                <div class="feature-text">
+                  <h3>Expert Craftsmanship</h3>
+                  <p>
+                    Each fragrance is meticulously crafted by master perfumers with decades of experience
+                  </p>
+                </div>
+              </div>
+              <div class="feature">
+                <div class="feature-icon">
+                  <i class="fas fa-heart"></i>
+                </div>
+                <div class="feature-text">
+                  <h3>Loved by Connoisseurs</h3>
+                  <p>
+                    Trusted by fragrance enthusiasts for exceptional quality and unique scent profiles
+                  </p>
+                </div>
+              </div>
+              <div class="feature">
+                <div class="feature-icon">
+                  <i class="fas fa-truck"></i>
+                </div>
+                <div class="feature-text">
+                  <h3>Worldwide Shipping</h3>
+                  <p>
+                    Elegantly packaged and securely delivered to your doorstep, anywhere in the world
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="gallery-grid slide-in-right">
+            <div
+              class="gallery-item"
+              style="
+                background-image: url('./assests/perfume-lab1.jpg');
+                background-size: cover;
+                background-position: center;
+              "
+            >
+              <div class="gallery-overlay">
+                <i class="fas fa-flask"></i>
+              </div>
+            </div>
+            <div
+              class="gallery-item"
+              style="
+                background-image: url('./assests/perfume-ingredients.jpg');
+                background-size: cover;
+                background-position: center;
+              "
+            >
+              <div class="gallery-overlay">
+                <i class="fas fa-seedling"></i>
+              </div>
+            </div>
+            <div
+              class="gallery-item"
+              style="
+                background-image: url('./assests/perfume-creation.jpg');
+                background-size: cover;
+                background-position: center;
+              "
+            >
+              <div class="gallery-overlay">
+                <i class="fa-solid fa-mortar-pestle"></i>
+              </div>
+            </div>
+            <div
+              class="gallery-item"
+              style="
+                background-image: url('./assests/perfume-packaging.jpg');
+                background-size: cover;
+                background-position: center;
+              "
+            >
+              <div class="gallery-overlay">
+                <i class="fas fa-gift"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+      <div class="container">
+        <h2 class="section-title fade-in">What Our Clients Say</h2>
+        <div class="testimonials-container">
+          <div class="testimonials-track">
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <img
+                  class="testimonial-avatar"
+                  src="https://i.pravatar.cc/50?u=ananya"
+                  alt="Ananya Sharma"
+                  style="
+                    width: 50px;
+                    height: 50px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                  "
+                  onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+                />
+                <div class="testimonial-avatar" style="display: none">A</div>
+                <div class="testimonial-info">
+                  <h4>Ananya Sharma</h4>
+                  <div class="testimonial-stars">★★★★★</div>
+                </div>
+              </div>
+              <p class="testimonial-text">
+                "Ombre Noir is absolutely enchanting! The scent lasts all day and I receive compliments everywhere I go. This is my signature fragrance now."
+              </p>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <img
+                  class="testimonial-avatar"
+                  src="https://i.pravatar.cc/50?u=vikram"
+                  alt="Vikram Singh"
+                  style="
+                    width: 50px;
+                    height: 50px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                  "
+                  onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+                />
+                <div class="testimonial-avatar" style="display: none">V</div>
+                <div class="testimonial-info">
+                  <h4>Vikram Singh</h4>
+                  <div class="testimonial-stars">★★★★★</div>
+                </div>
+              </div>
+              <p class="testimonial-text">
+                "The quality is exceptional. Citrus Aureus is my go-to for business meetings – sophisticated yet refreshing. Excellent customer service too!"
+              </p>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <img
+                  class="testimonial-avatar"
+                  src="https://i.pravatar.cc/50?u=priya"
+                  alt="Priya Mehta"
+                  style="
+                    width: 50px;
+                    height: 50px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                  "
+                  onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+                />
+                <div class="testimonial-avatar" style="display: none">P</div>
+                <div class="testimonial-info">
+                  <h4>Priya Mehta</h4>
+                  <div class="testimonial-stars">★★★★★</div>
+                </div>
+              </div>
+              <p class="testimonial-text">
+                "Rose Élysium captured my heart! It's the perfect balance of floral and sophistication. The packaging is exquisite – feels truly luxurious."
+              </p>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <img
+                  class="testimonial-avatar"
+                  src="https://i.pravatar.cc/50?u=rahul"
+                  alt="Rahul Verma"
+                  style="
+                    width: 50px;
+                    height: 50px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                  "
+                  onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+                />
+                <div class="testimonial-avatar" style="display: none">R</div>
+                <div class="testimonial-info">
+                  <h4>Rahul Verma</h4>
+                  <div class="testimonial-stars">★★★★★</div>
+                </div>
+              </div>
+              <p class="testimonial-text">
+                "Vanilla Ambré is perfection for evening wear. The scent evolves beautifully throughout the night. Worth every rupee!"
+              </p>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <img
+                  class="testimonial-avatar"
+                  src="https://i.pravatar.cc/50?u=neha"
+                  alt="Neha Kapoor"
+                  style="
+                    width: 50px;
+                    height: 50px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                  "
+                  onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+                />
+                <div class="testimonial-avatar" style="display: none">N</div>
+                <div class="testimonial-info">
+                  <h4>Neha Kapoor</h4>
+                  <div class="testimonial-stars">★★★★★</div>
+                </div>
+              </div>
+              <p class="testimonial-text">
+                "I've tried many luxury brands, but L'Essence stands out. The fragrances are unique, long-lasting, and make a statement."
+              </p>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-header">
+                <img
+                  class="testimonial-avatar"
+                  src="https://i.pravatar.cc/50?u=arjun"
+                  alt="Arjun Reddy"
+                  style="
+                    width: 50px;
+                    height: 50px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                  "
+                  onerror="this.style.display='none';this.nextElementSibling.style.display='flex';"
+                />
+                <div class="testimonial-avatar" style="display: none">A</div>
+                <div class="testimonial-info">
+                  <h4>Arjun Reddy</h4>
+                  <div class="testimonial-stars">★★★★★</div>
+                </div>
+              </div>
+              <p class="testimonial-text">
+                "The discovery set helped me find my perfect scent. Customer service guided me beautifully. Now I'm a loyal customer!"
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item fade-in">
+            <div class="stat-number" data-target="12500">0</div>
+            <div class="stat-label">Fragrances Sold</div>
+          </div>
+          <div class="stat-item fade-in">
+            <div class="stat-number" data-target="48">0</div>
+            <div class="stat-label">Unique Scents</div>
+          </div>
+          <div class="stat-item fade-in">
+            <div class="stat-number" data-target="4.9">0</div>
+            <div class="stat-label">Avg. Rating</div>
+          </div>
+          <div class="stat-item fade-in">
+            <div class="stat-number" data-target="35">0</div>
+            <div class="stat-label">Countries Served</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section" id="shop">
+      <div class="container">
+        <div class="cta-content fade-in">
+          <h2>Find Your Signature Scent</h2>
+          <p>
+            Discover the fragrance that tells your story and becomes an extension of your personality
+          </p>
+          <div class="cta-buttons">
+            <a href="#" class="cta-btn">
+              <i class="fas fa-gem"></i> View Collection
+            </a>
+            <a href="#" class="cta-btn">
+              <i class="fas fa-question-circle"></i> Scent Consultation
+            </a>
+            <a href="#" class="cta-btn">
+              <i class="fas fa-box-open"></i> Discovery Set
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>L'Essence Perfumes</h3>
+            <p>
+              Crafting timeless fragrances with modern luxury since 2010. Your scent journey is our passion.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-pinterest-p"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="collection.html">Collection</a></li>
+              <li><a href="#about">Our Story</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="#shop">Shop Now</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>Contact Info</h3>
+            <ul class="footer-links">
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 5th Avenue, Connaught Place, Delhi
+              </li>
+              <li><i class="fas fa-phone"></i> +91 98765 43210</li>
+              <li><i class="fas fa-envelope"></i> contact@lessenceperfumes.com</li>
+              <li><i class="fas fa-clock"></i> Mon-Sat: 10 AM - 7 PM</li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h3>Shop With Us</h3>
+            <ul class="footer-links">
+              <li>
+                <a href="#"><i class="fas fa-external-link-alt"></i> Our Boutique</a>
+              </li>
+              <li>
+                <a href="#"><i class="fas fa-truck"></i> Shipping Policy</a>
+              </li>
+              <li>
+                <a href="#"><i class="fas fa-exchange-alt"></i> Return Policy</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2025 L'Essence Perfumes. All rights reserved. Crafted with passion for scent connoisseurs.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/index.js"></script>
+  </body>
+</html>
